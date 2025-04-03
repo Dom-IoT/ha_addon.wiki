@@ -108,7 +108,7 @@ Dans notre cas, la machine virtuelle se trouvant sur notre ordinateur, son adres
 |    ssh   |      TCP     |             |      2222     |              |       22       |
 
 > [!NOTE]  
-> On ne peut pas utiliser le port 22 pour notre machine car il faudrait donner les droits d'administrateur à Virtualbox pour utiliser tous les > ports inférieurs à 1024, se qui est une très mauvaise idée. À la place, on utilisera le port 2222.
+> On ne peut pas utiliser le port 22 pour notre machine car il faudrait donner les droits d'administrateur à Virtualbox pour utiliser tous les > ports inférieurs à 1024, ce qui est une très mauvaise idée. À la place, on utilisera le port 2222.
 
 Maintenant le port 2222 de votre ordinateur redirige vers le port 22 de la machine virtuelle et vous
 pouvez vous connecté en SSH avec la commande suivante :
