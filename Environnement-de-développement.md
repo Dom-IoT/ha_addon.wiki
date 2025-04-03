@@ -1,9 +1,9 @@
 Ce tutoriel explique comment mettre en place votre environnement de développement pour pouvoir concevoir votre application avec du "hot reload".
 
 # Prérequis
-Avoir Home Assistant Supervised d'installé sur machine virtuelle Debian
-Avoir SSH de configuré
-Avoir Git de configuré avec son terminal
+* Avoir réalisé le [Tutoriel 1](Installer-Home-Assistant-avec-Debian)
+* Avoir SSH de configuré
+* Avoir Git de configuré avec son terminal
 
 # Installer ansible
 Ansible va nous permettre de faire un script pour automatiser la mise à jour de notre code afin de nous permettre de voir nos modifications en temps réel, ce que l'on appelle le "hot reload".
